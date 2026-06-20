@@ -1,0 +1,25 @@
+# Wishlist source of truth (copy to data/wishlist.yaml and edit).
+#
+# Each item pins a SPECIFIC printing of a card: the booster (via its setCode)
+# and the rarity you're hunting, plus a priority (1 = nice to have, 5 = grail).
+# List the same card multiple times for different printings.
+#
+# Identify the card by `name` (exact, fuzzy-resolved) or by `id` (passcode).
+# Not sure of the exact setCode / rarity? Run:
+#   npm run add-card -- "blue-eyes white dragon"
+# and paste the printing it prints back here.
+
+owner: junon # Phase 0 ignores this; Phase 1 uses it as the per-user slug
+
+items:
+  - name: Dark Magician
+    setCode: SDY-006
+    rarity: Ultra Rare
+    priority: 5
+    note: prefer near-mint
+
+  - id: 89631139 # Blue-Eyes White Dragon (by passcode)
+    setCode: SDK-001
+    rarity: Ultra Rare
+    priority: 4
+    quantity: 2

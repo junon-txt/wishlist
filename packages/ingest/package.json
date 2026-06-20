@@ -1,0 +1,14 @@
+{
+  "name": "@wishlist/ingest",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@wishlist/domain": "*",
+    "yaml": "^2.5.1"
+  }
+}

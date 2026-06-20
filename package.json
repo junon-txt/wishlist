@@ -1,0 +1,27 @@
+{
+  "name": "wishlist-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gallery to expose wishlisted YuGiOh! cards",
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "sync": "tsx packages/ingest/src/cli/sync.ts",
+    "add-card": "tsx packages/ingest/src/cli/add-card.ts",
+    "dev": "npm run dev --workspace apps/web",
+    "build": "npm run build --workspace apps/web",
+    "preview": "npm run preview --workspace apps/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

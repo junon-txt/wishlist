@@ -1,0 +1,39 @@
+# My YuGiOh! wishlist — the source of truth.
+# Each item pins a specific printing (setCode + rarity) + priority (1..5).
+# Discover printings with:  npm run add-card -- "<partial name>"
+# Then:  npm run sync   (resolves cards, downloads images, builds the gallery)
+
+owner: junon
+
+items:
+  - name: Dark Magician
+    setCode: LOB-EN005
+    rarity: Ultra Rare
+    priority: 5
+    note: prefer near-mint, 1st edition if possible
+
+  - name: Dark Magician # same card, a cheaper printing I'd also take
+    setCode: LDK2-ENY10
+    rarity: Common
+    priority: 2
+
+  - id: 89631139 # Blue-Eyes White Dragon (by passcode)
+    setCode: KC01-EN004
+    rarity: Ultra Rare
+    priority: 4
+    quantity: 2
+
+  - id: 89631139
+    setCode: SDDC-EN004
+    rarity: Common
+    priority: 1
+
+  - name: Pot of Greed
+    setCode: LOB-EN119
+    rarity: Rare
+    priority: 3
+
+  - name: Pot of Greed
+    setCode: SYE-040
+    rarity: Common
+    priority: 2
